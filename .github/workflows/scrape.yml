@@ -81,7 +81,7 @@ jobs:
         env:
           MONEYMAN_CONFIG: ${{ secrets.MONEYMAN_CONFIG }}
           MONEYMAN_CONFIG_SECRET: ${{ secrets.MONEYMAN_CONFIG_SECRET }}
-          DEBUG: ${{ github.event.inputs.DEBUG || '' }}
+          DEBUG: ${{ github.event.inputs.DEBUG || 'moneyman:*' }}
           TZ: "Asia/Jerusalem"
           SEND_NEW_CONFIG_TO_TG: ${{ github.event.inputs.sendNewConfigToTg }}
           MONEYMAN_UNSAFE_STDOUT: "true"
